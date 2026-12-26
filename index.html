@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <link rel="manifest" href="/static/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <title>TikTok Russia Companion</title>
+</head>
+<body>
+<header><div class="brand"><span class="mark">♪</span><div><b>TikTok Russia</b><small>Companion</small></div></div><span class="online"><i></i> Сервер</span></header>
+<main>
+  <section class="hero"><p class="eyebrow">ТВОЯ ПАНЕЛЬ</p><h1>Всё под контролем.</h1><p>Выбирай регион для подборок, следи за расписанием и проверяй состояние сервера.</p></section>
+  <section class="panel">
+    <div class="panel-head"><h2>Регион контента</h2><span class="pill">Настройка</span></div>
+    <select id="region">
+      <option value="RU">🇷🇺 Россия</option><option value="GB">🇬🇧 Великобритания</option>
+      <option value="US">🇺🇸 США</option><option value="DE">🇩🇪 Германия</option>
+      <option value="FR">🇫🇷 Франция</option><option value="JP">🇯🇵 Япония</option>
+      <option value="TR">🇹🇷 Турция</option><option value="KZ">🇰🇿 Казахстан</option>
+    </select>
+    <p class="hint">Это предпочтение для подбора контента внутри этой панели. Оно не меняет страну TikTok-аккаунта и не обходит региональные ограничения.</p>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Auto Flame</h2><span class="pill green">Расписание активно</span></div>
+    <div class="times"><div><small>Проверка №1</small><strong>12:00</strong></div><div><small>Проверка №2</small><strong>03:00</strong></div></div>
+    <p class="hint">Сервер проверяет расписание круглосуточно и записывает событие в журнал. Он не отправляет сообщения или стикеры в TikTok.</p>
+    <button id="test">Проверить сейчас</button>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Свежая лента 2026</h2><span class="pill">Подборки</span></div>
+    <p class="hint">Панель не получает личную ленту TikTok. Открывай официальный TikTok для просмотра актуальных рекомендаций.</p>
+    <a class="primary-link" href="https://www.tiktok.com/" target="_blank" rel="noopener">Открыть TikTok ↗</a>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Состояние сервера</h2><span class="pill green" id="state">Проверка…</span></div>
+    <p class="server-time" id="serverTime">—</p><div id="log" class="log">Загрузка журнала…</div>
+  </section>
+  <p class="foot">Независимая companion-панель. Не является официальным приложением TikTok и не связана с ByteDance.</p>
+</main>
+<nav><a class="active" href="#top">⌂<small>Главная</small></a><a href="#region">◎<small>Регион</small></a><a href="#flame">🔥<small>Огонёк</small></a><a href="https://www.tiktok.com/">♪<small>TikTok</small></a></nav>
+<script src="/static/app.js"></script>
+</body></html>
